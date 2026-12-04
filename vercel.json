@@ -7,6 +7,7 @@
     { "source": "/redirect/2kg-extinguisher", "destination": "https://www.ebay.co.uk/itm/178088979777", "statusCode": 302 },
     { "source": "/redirect/100key-macropad", "destination": "https://www.amazon.co.uk/Keychron-Programmable-Customizable-Shine-Through-Hot-Swappable/dp/B0H4QKDL14/", "statusCode": 302 },
     { "source": "/redirect/pc-build", "destination": "https://uk.pcpartpicker.com/list/dFY3H3", "statusCode": 302 },
-    { "source": "/redirect/x32-rack", "destination": "https://www.thomann.co.uk/behringer_x32_rack.htm", "statusCode": 302 }
+    { "source": "/redirect/x32-rack", "destination": "https://www.gear4music.com/PA-DJ-and-Lighting/Behringer-X32-RACK-Digital-Mixing-Console/PNO", "statusCode": 302 },
+    { "source": "/redirect/x32-rack-ebay", "destination": "https://www.ebay.co.uk/itm/147704107706", "statusCode": 302 }
   ]
 }
