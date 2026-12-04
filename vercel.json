@@ -1,6 +1,6 @@
 {
   "redirects": [
-    { "source": "/redirect/guitar-hangerr", "destination": "https://www.amazon.co.uk/dp/B08B5QPY6V/", "statusCode": 302 },
+    { "source": "/redirect/guitar-hanger", "destination": "https://www.amazon.co.uk/dp/B08B5QPY6V/", "statusCode": 302 },
     { "source": "/redirect/uno-no-mercy", "destination": "https://www.ebay.co.uk/itm/178177089011", "statusCode": 302 },
     { "source": "/redirect/big-mug", "destination": "https://www.amazon.co.uk/Ximoryn-mug-servings-microwave-dishwasher/dp/B0H2N4Y7B4/", "statusCode": 302 },
     { "source": "/redirect/200pcs-poker-set", "destination": "https://www.amazon.co.uk/Global-Gizmos-Poker-Aluminium-Pieces/dp/B004PU6XZC/", "statusCode": 302 },
