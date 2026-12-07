@@ -8,6 +8,10 @@
     { "source": "/redirect/100key-macropad", "destination": "https://www.amazon.co.uk/Keychron-Programmable-Customizable-Shine-Through-Hot-Swappable/dp/B0H4QKDL14/", "statusCode": 302 },
     { "source": "/redirect/pc-build", "destination": "https://uk.pcpartpicker.com/list/dFY3H3", "statusCode": 302 },
     { "source": "/redirect/x32-rack", "destination": "https://www.gear4music.com/PA-DJ-and-Lighting/Behringer-X32-RACK-Digital-Mixing-Console/PNO", "statusCode": 302 },
-    { "source": "/redirect/x32-rack-ebay", "destination": "https://www.ebay.co.uk/itm/147704107706", "statusCode": 302 }
+    { "source": "/redirect/x32-rack-ebay", "destination": "https://www.ebay.co.uk/itm/147704107706", "statusCode": 302 },
+    { "source": "/redirect/mini-fridge", "destination": "https://www.amazon.co.uk/AstroAI-Fridge-Cooler-Bedrooms-Skincare/dp/B0CHRPTXBJ", "statusCode": 302 },
+    { "source": "/links/directory.html", "destination": "../links.html", "statusCode": 302 },
+    { "source": "/redirect/titanium-wallet", "destination": "https://www.amazon.co.uk/AKIELO-Blocking-Minimalist-Contactless-Protector/dp/B076FW99RD/", "statusCode": 302 },
+    { "source": "/redirect/power-tower", "destination": "https://www.amazon.co.uk/Extension-Outlets-Protected-Bedroom-Accessories-Black/dp/B0F9YN3TSX/", "statusCode": 302 }
   ]
 }
