@@ -44,3 +44,9 @@ a {
 .playwrite {
   font-family: "Playwrite NZ Basic", cursive;
 }
+
+.new {
+  font-weight: bold;
+  text-decoration: underline wavy blueviolet;
+  color:#FFAAEE;
+}
