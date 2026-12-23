@@ -3,20 +3,17 @@
     { "source": "/links/directory.html", "destination": "../links.html", "statusCode": 302 },
 
     { "source": "/redirect/uno-no-mercy", "destination": "https://www.ebay.co.uk/itm/178177089011", "statusCode": 302 },  
-    { "source": "/redirect/2kg-extinguisher", "destination": "https://www.ebay.co.uk/itm/178088979777", "statusCode": 302 },
     
-    { "source": "/redirect/pc-build", "destination": "https://uk.pcpartpicker.com/list/dFY3H3", "statusCode": 302 },
     { "source": "/redirect/x32-rack", "destination": "https://www.gear4music.com/PA-DJ-and-Lighting/Behringer-X32-RACK-Digital-Mixing-Console/PNO", "statusCode": 302 },
 
     { "source": "/redirect/guitar-hanger", "destination": "https://www.amazon.co.uk/dp/B08B5QPY6V/", "statusCode": 302 },
     { "source": "/redirect/fob-watch", "destination": "https://www.amazon.co.uk/dp/B08RBDZ86P?th=1/", "statusCode": 302 },
     { "source": "/redirect/titanium-wallet", "destination": "https://www.amazon.co.uk/dp/B076FW99RD/", "statusCode": 302 },
     { "source": "/redirect/big-mug", "destination": "https://www.amazon.co.uk/dp/B0H2N4Y7B4/", "statusCode": 302 },
-    { "source": "/redirect/power-tower", "destination": "https://www.amazon.co.uk/dp/B0F9YN3TSX/", "statusCode": 302 },
+    { "source": "/redirect/power-tower", "destination": "https://www.amazon.co.uk/dp/B0GF2FZGNY/ref=twister_B0GVY7RMH3?th=1", "statusCode": 302 },
     { "source": "/redirect/10kg-blanket", "destination": "https://www.amazon.co.uk/dp/B0HFSWQ6CB?th=1", "statusCode": 302 },
     { "source": "/redirect/mini-fridge", "destination": "https://www.amazon.co.uk/dp/B0DKNC94RC/?th=1", "statusCode": 302 },
-    { "source": "/redirect/100key-macropad", "destination": "https://www.amazon.co.uk/dp/B0H4QKDL14/", "statusCode": 302 }
-  
+    { "source": "/redirect/ergox-chair", "destination": "https://www.amazon.co.uk/dp/B0F7L68V1X?th=1", "statusCode": 302  }
 
     
   ]
